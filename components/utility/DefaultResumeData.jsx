@@ -1,87 +1,108 @@
 const DefaultResumeData = {
-  name: "BADAVATH SRIKANTH",
-  position: "Data Scientist",
-  contactInformation: "+91 9701482514",
-  email: "badavathsrikanth149@gmail.com",
-  address: "Nizamabaad, Telangana",
+  name: "PENDYALA SHANKAR",
+  position: "Computer Science Undergraduate",
+  contactInformation: "+91 8125409327",
+  email: "shankarpendyala006@gmail.com",
+  address: "Maturi Venkata Subba Rao Engineering College",
   profilePicture: "",
   socialMedia: [
     {
-      socialMedia: "Github",
-      link: "github.com//srikanth284",
-    },
-    {
       socialMedia: "LinkedIn",
-      link: "linkedin.com/in/badavathsrikanth",
-    },
-    {
-      socialMedia: "Website",
-      link: "srikanthbadavath.me",
+      link: "www.linkedin.com/in/shankar-s06",
     },
   ],
-  summary: "Resourceful Developer with 1 years of experience in designing and developing user interfaces, testing and training employees. Skilled at utilizing a wide variety of tools and programs to provide effective applications.",
+  summary: "Driven Computer Science undergraduate with hands-on experience in data analysis and AI-driven application development. 3-time hackathon winner with strong problem-solving, innovation, and teamwork skills. Skilled in building practical, scalable, data-driven solutions for real-world challenges. Seeking a Software Development Intern role to contribute to impactful technology-driven products.",
   education: [
     {
-      "school": "Bachelor of Technology in computer science",
-      "degree": "Computer Science and Engineering(Data Science (ML&AI))",
-      "startYear": "2020-08-20",
-      "endYear": "2024-07-01"
+      "school": "Maturi Venkata Subba Rao Engineering College",
+      "degree": "B.E. Computer Science & Engineering | CPI: 8.90",
+      "startYear": "2023-08-01",
+      "endYear": "Present"
+    },
+    {
+      "school": "Ideal Junior College",
+      "degree": "Intermediate - Physics, Chemistry & Mathematics | CPI: 8.80",
+      "startYear": "2021-06-01",
+      "endYear": "2023-05-01"
+    },
+    {
+      "school": "EUHS",
+      "degree": "SSC | CPI: 10.0",
+      "startYear": "2020-06-01",
+      "endYear": "2021-05-01"
     },
   ],
   workExperience: [
     {
-      "company": "Blenheim Chalcot",
-      "position": "Data Scientist",
-      "description": "Blenheim Chalcot is a global software company that offers user interface UI development tools and components for a range of developer applications across all platforms.",
-      "keyAchievements": "Created and maintained 10 web applications for numerous national and foreign clients.\nEnsured that the user interfaces and user experience of the software applications developed by the team met at least 80% of users expectations.\nCreated and analyzed 500 unit test cases.\nDeveloped python scripts to automate image's noise-reduction process which helped improve research analysis time by 40%.\nEstablished and lead a team of 10 people; covering every key role in the early stages.",
-      "startYear": "2023-06-12",
+      "company": "LawVriksh",
+      "position": "Software Development Intern",
+      "description": "Legal-tech internship focused on web module development, backend features, API optimization, and structured JSON-based data communication.",
+      "keyAchievements": "Contributed to the development and enhancement of legal-tech web modules, improving system efficiency and user workflow automation.\nCollaborated with the development team to implement backend features, optimize APIs, and ensure structured JSON-based data communication.\nAssisted in debugging, performance optimization, and feature deployment, strengthening platform reliability and user experience.",
+      "startYear": "2025-09-01",
+      "endYear": "2025-11-01"
+    },
+  ],
+  projects: [
+    {
+      "name": "AgriConnect - Sustainable Agri Supply Chain",
+      "link": "",
+      "description": "Hackathon-winning full-stack web application connecting farmers with industries to trade agricultural waste.",
+      "keyAchievements": "Built RESTful APIs, structured database design, and scalable backend architecture to enable efficient data flow and transactions.\nImplemented CRUD operations, role-based workflows, and location-based matching logic to optimize supply chain efficiency.\nPromoted sustainable waste management through a circular economy approach.",
+      "startYear": "2025-02-01",
+      "endYear": "2025-03-01"
+    },
+    {
+      "name": "Sign Language Translator - Real-Time Communication Assistant",
+      "link": "",
+      "description": "Foundation project using computer vision and machine learning to convert American Sign Language gestures into text.",
+      "keyAchievements": "Programmed an LSTM-based deep learning model in Python to recognize ASL gestures from video input.\nLeveraged OpenCV for efficient video frame preprocessing and real-time gesture classification at 15 FPS.\nAchieved over 90% accuracy, improving communication speed and accessibility for individuals with hearing impairments.",
+      "startYear": "2024-09-01",
+      "endYear": "2024-12-01"
+    },
+    {
+      "name": "GATEPrep AI Buddy - AI-Based GATE Preparation Platform",
+      "link": "",
+      "description": "Full-stack exam preparation platform with Admin and Student dashboards, secure authentication simulation, and subject-wise syllabus management.",
+      "keyAchievements": "Implemented a dynamic mock test system with timed assessments, automated evaluation, and performance tracking to replicate real GATE exam conditions.\nDesigned a scalable RESTful backend architecture with modular structure and modern UI.\nMaintained clean code practices and improved the overall user experience.",
+      "startYear": "2025-04-01",
       "endYear": "Present"
-    },
-    {
-      "company": "Reilty Group",
-      "position": "Front End Web Developer",
-      "description": "Reilty Group is an industry-leading provider of online gambling software and solutions.",
-      "keyAchievements": "Increased by 35% the reach of users to the platform, over the installation of the web platform in mobile devices.\nDelivered 30 web solutions.\nReplaced 1 full-time web developer under part-time employment achieving a productivity gain of over 60% as measured by working hours.\nWorked with more than 4 different teams at different points of time and provided end-to-end solutions for clients.",
-      "startYear": "2023-02-22",
-      "endYear": "2023-03-09"
-    },
-    {
-      "company": "HellX",
-      "position": "Python Developer",
-      "description": "Heller is a Software Editor specialized in logistics management.",
-      "keyAchievements": "Developed several automation systems - saved over $50,000 annually.\nJoined the team as #10 employee as a developer working directly with the biggest customers.\nInvolved in coding as per the requirement, delivered well ahead of time which saved project cost by 20%.\nReduced database size by nearly 50% and improved its performance by 20%.\nDelivery time of good reduced by 50%.",
-      "startYear": "2023-02-22",
-      "endYear": "2023-03-09"
     }
   ],
-  projects: [],
   skills: [
     {
-      title: "Technical Skills",
+      title: "Programming Languages",
       skills: [
-        "JavaScript", "Python", "Web Services", "C++", "HTML5", "CSS", "SQL", "User Interface", "Creativity","AWS","GCP"
+        "Python", "Java", "PHP", "R", "C"
       ]
     },
     {
-      title: "Soft Skills",
+      title: "Web Technologies",
       skills: [
-        "Collaboration", "Problem-solving", "Communication", "Time management", "Result-oriented"
+        "HTML", "CSS", "JavaScript", "Tailwind CSS", "Bootstrap", "React"
       ]
     },
     {
-      title: "Additional Skills",
+      title: "Database & Analytics",
       skills: [
-        "Public Speaking", "Writing", "Research"
-      ] 
+        "MySQL", "SQL Queries", "Database Design", "Tableau", "Power BI", "EDA", "Data Visualization"
+      ]
+    },
+    {
+      title: "Tools & Core Concepts",
+      skills: [
+        "GitHub", "VS Code", "Jupyter Notebook", "OOPs", "DBMS", "RESTful APIs", "Data Structures & Algorithms"
+      ]
     }
   ],
   languages: [
     "English",
+    "Telugu",
     "Hindi",
   ],
   certifications: [
-    "Certified Web Professional-Web Developer",
-    "Java Development Certified Professional",
+    "Google Analytics Certification",
+    "Discover Data Analysis",
+    "Database Programming",
   ],
 };
 
